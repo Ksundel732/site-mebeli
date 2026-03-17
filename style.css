@@ -1,0 +1,88 @@
+/* Общие стили */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #111;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 1px solid #eee;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+nav a:hover {
+    color: black;
+}
+
+/* Баннер */
+section:first-of-type {
+    background: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7') center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* Секции */
+section {
+    padding: 40px 20px;
+}
+
+/* Товары */
+section:nth-of-type(2) div {
+    display: inline-block;
+    margin: 15px;
+    text-align: center;
+}
+
+section:nth-of-type(2) img {
+    border-radius: 10px;
+}
+
+/* Контент 2 */
+section:nth-of-type(3) p {
+    font-size: 18px;
+}
+
+/* Форма */
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #333;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
